@@ -14,7 +14,7 @@ Hello there, I write simulation and data analysis software as well as some embed
 
 ## Featured Projects
 
-- [**ESP32ChessBot**](https://github.com/ncolyer11/ESP32ChessBot) (C++): a chess engine of roughly 1,000 to 1,500 Elo, built for speed and memory efficiency so it runs on an ESP32 with about 200 kB of RAM
+- [**ESP32ChessBot**](https://github.com/ncolyer11/ESP32ChessBot) (C++): a chess engine of roughly 2000 Elo (Lichess), built for speed and memory efficiency so it runs on an ESP32 with about 200 kB of RAM
 - [**Stochastic Growth Simulator**](https://github.com/ncolyer11/Chorus-Simulator) (Julia): a Monte Carlo style simulation of branching growth on a 3D lattice, driven by random update events. It records population counts, spatial positions and mean extents over time to estimate the expected size and shape of a fully grown chorus plant structure in Minecraft
 - [**Stemlight**](https://github.com/ncolyer11/Stemlight) (Python): a detailed GUI program with extensive tools for analysing and learning about nether tree growth patterns and farming
 - [**S2RM: Schematic to Raw Materials**](https://github.com/ncolyer11/S2RM) (Java, Python): a fast GUI program that turns a list of required materials into their base raw materials
